@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:23:29+09:00",
+  "updated": "2026-11-30T11:47:54+09:00",
   "source": "KRX KIND / DART",
   "items": [
     {
@@ -1409,9 +1409,9 @@
     {
       "name": "씨아이에스케미칼",
       "code": null,
-      "subStart": "2026-12-10",
-      "subEnd": "2026-12-11",
-      "listDate": "2026-12-22",
+      "subStart": "2027-01-21",
+      "subEnd": "2027-01-22",
+      "listDate": "2027-02-03",
       "priceBandLow": null,
       "priceBandHigh": null,
       "finalPrice": null,
