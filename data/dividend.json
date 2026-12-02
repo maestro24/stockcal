@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:01:41+09:00",
+  "updated": "2026-12-03T01:54:13+09:00",
   "source": "DART",
   "items": [
     {
@@ -11,20 +11,20 @@
       "market": "KOSPI"
     },
     {
-      "name": "이노테나",
-      "code": "333050",
-      "exDate": "2026-10-28",
-      "payDate": "2026-11-24",
-      "amount": 19,
-      "market": "KOSDAQ"
-    },
-    {
       "name": "BNK금융지주",
       "code": "138930",
       "exDate": "2026-11-25",
       "payDate": "2026-12-10",
       "amount": 737,
       "market": "KOSPI"
+    },
+    {
+      "name": "KZ정밀",
+      "code": "036560",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-02",
+      "amount": 900,
+      "market": "KOSDAQ"
     },
     {
       "name": "한컴",
