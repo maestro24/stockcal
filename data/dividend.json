@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:54:13+09:00",
+  "updated": "2026-12-04T06:02:34+09:00",
   "source": "DART",
   "items": [
     {
@@ -11,11 +11,11 @@
       "market": "KOSPI"
     },
     {
-      "name": "BNK금융지주",
-      "code": "138930",
-      "exDate": "2026-11-25",
-      "payDate": "2026-12-10",
-      "amount": 737,
+      "name": "CJ대한통운",
+      "code": "000120",
+      "exDate": "2026-12-18",
+      "payDate": "2026-12-31",
+      "amount": 3932,
       "market": "KOSPI"
     },
     {
@@ -24,6 +24,14 @@
       "exDate": "2026-12-31",
       "payDate": "2026-12-02",
       "amount": 900,
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "서부T&D",
+      "code": "006730",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-03",
+      "amount": 100,
       "market": "KOSDAQ"
     },
     {

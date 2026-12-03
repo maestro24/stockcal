@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:53:59+09:00",
+  "updated": "2026-12-04T06:02:20+09:00",
   "source": "KRX KIND / DART",
   "items": [
     {
@@ -55,20 +55,6 @@
       "finalPrice": 2000,
       "underwriters": [
         "미래에셋증권 주식회사"
-      ],
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "아로마티카",
-      "code": null,
-      "subStart": "2025-11-18",
-      "subEnd": "2025-11-19",
-      "listDate": "2025-11-27",
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "finalPrice": 8000,
-      "underwriters": [
-        "신한투자증권 주식회사"
       ],
       "market": "KOSDAQ"
     },
@@ -266,21 +252,6 @@
       "finalPrice": 2000,
       "underwriters": [
         "IBK투자증권(주)"
-      ],
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "알지노믹스",
-      "code": null,
-      "subStart": "2025-12-09",
-      "subEnd": "2025-12-10",
-      "listDate": "2025-12-18",
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "finalPrice": 22500,
-      "underwriters": [
-        "엔에이치투자증권(주)",
-        "삼성증권(주)"
       ],
       "market": "KOSDAQ"
     },
@@ -1365,6 +1336,20 @@
       "market": "KOSDAQ"
     },
     {
+      "name": "엔키화이트햇",
+      "code": null,
+      "subStart": "2026-12-01",
+      "subEnd": "2026-12-02",
+      "listDate": "2026-12-11",
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "finalPrice": 16500,
+      "underwriters": [
+        "신영증권(주)"
+      ],
+      "market": "KOSDAQ"
+    },
+    {
       "name": "우리투자제1호스팩",
       "code": null,
       "subStart": "2026-12-02",
@@ -1372,7 +1357,7 @@
       "listDate": "2026-12-14",
       "priceBandLow": null,
       "priceBandHigh": null,
-      "finalPrice": null,
+      "finalPrice": 2000,
       "underwriters": [
         "주식회사 우리투자증권"
       ],
@@ -1384,6 +1369,20 @@
       "subStart": "2026-12-07",
       "subEnd": "2026-12-08",
       "listDate": "2026-12-16",
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "finalPrice": null,
+      "underwriters": [
+        "한국투자증권(주)"
+      ],
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "인터엑스",
+      "code": null,
+      "subStart": "2026-12-09",
+      "subEnd": "2026-12-10",
+      "listDate": "2026-12-21",
       "priceBandLow": null,
       "priceBandHigh": null,
       "finalPrice": null,
