@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-04T06:02:34+09:00",
+  "updated": "2026-12-04T19:43:37+09:00",
   "source": "DART",
   "items": [
-    {
-      "name": "GS",
-      "code": "078930",
-      "exDate": "2026-09-30",
-      "payDate": "2026-11-26",
-      "amount": 840,
-      "market": "KOSPI"
-    },
     {
       "name": "CJ대한통운",
       "code": "000120",
