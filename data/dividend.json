@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-04T19:43:37+09:00",
+  "updated": "2026-12-08T16:11:01+09:00",
   "source": "DART",
   "items": [
+    {
+      "name": "금비",
+      "code": "008870",
+      "exDate": "2026-09-30",
+      "payDate": "2026-12-22",
+      "amount": 800,
+      "market": "KOSPI"
+    },
     {
       "name": "CJ대한통운",
       "code": "000120",
@@ -9,6 +17,22 @@
       "payDate": "2026-12-31",
       "amount": 3932,
       "market": "KOSPI"
+    },
+    {
+      "name": "농심홀딩스",
+      "code": "072710",
+      "exDate": "2026-12-23",
+      "payDate": "2026-12-23",
+      "amount": 20000,
+      "market": "KOSPI"
+    },
+    {
+      "name": "DH오토리드",
+      "code": "290120",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-08",
+      "amount": 100,
+      "market": "KOSDAQ"
     },
     {
       "name": "KZ정밀",
@@ -24,6 +48,14 @@
       "exDate": "2026-12-31",
       "payDate": "2026-12-03",
       "amount": 100,
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "에스에이티",
+      "code": "060540",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-07",
+      "amount": 50,
       "market": "KOSDAQ"
     },
     {
