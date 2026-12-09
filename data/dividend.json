@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:11:01+09:00",
+  "updated": "2026-12-09T14:58:14+09:00",
   "source": "DART",
   "items": [
     {
@@ -43,6 +43,22 @@
       "market": "KOSDAQ"
     },
     {
+      "name": "비씨월드제약",
+      "code": "200780",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-09",
+      "amount": 100,
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "비엠티",
+      "code": "086670",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-09",
+      "amount": 600,
+      "market": "KOSDAQ"
+    },
+    {
       "name": "서부T&D",
       "code": "006730",
       "exDate": "2026-12-31",
@@ -59,12 +75,12 @@
       "market": "KOSDAQ"
     },
     {
-      "name": "한컴",
-      "code": "030520",
+      "name": "한솔로지스틱스",
+      "code": "009180",
       "exDate": "2026-12-31",
-      "payDate": "2026-12-01",
-      "amount": 600,
-      "market": "KOSDAQ"
+      "payDate": "2026-12-09",
+      "amount": 140,
+      "market": "KOSPI"
     }
   ]
 }
