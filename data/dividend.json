@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:58:14+09:00",
+  "updated": "2026-12-10T18:50:35+09:00",
   "source": "DART",
   "items": [
     {
@@ -8,6 +8,22 @@
       "exDate": "2026-09-30",
       "payDate": "2026-12-22",
       "amount": 800,
+      "market": "KOSPI"
+    },
+    {
+      "name": "iM금융지주",
+      "code": "139130",
+      "exDate": "2026-11-26",
+      "payDate": "2026-12-09",
+      "amount": 2054,
+      "market": "KOSPI"
+    },
+    {
+      "name": "화승엔터프라이즈",
+      "code": "241590",
+      "exDate": "2026-12-09",
+      "payDate": "2026-12-15",
+      "amount": 5847,
       "market": "KOSPI"
     },
     {
@@ -32,14 +48,6 @@
       "exDate": "2026-12-31",
       "payDate": "2026-12-08",
       "amount": 100,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "KZ정밀",
-      "code": "036560",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-02",
-      "amount": 900,
       "market": "KOSDAQ"
     },
     {
@@ -72,6 +80,14 @@
       "exDate": "2026-12-31",
       "payDate": "2026-12-07",
       "amount": 50,
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "유니온바이오메트릭스",
+      "code": "203450",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-10",
+      "amount": 110,
       "market": "KOSDAQ"
     },
     {
