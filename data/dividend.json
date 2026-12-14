@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-11T19:59:09+09:00",
+  "updated": "2026-12-14T18:35:42+09:00",
   "source": "DART",
   "items": [
     {
-      "name": "금비",
-      "code": "008870",
+      "name": "방림",
+      "code": "003610",
       "exDate": "2026-09-30",
-      "payDate": "2026-12-22",
-      "amount": 800,
+      "payDate": "2027-01-11",
+      "amount": 317,
       "market": "KOSPI"
     },
     {
@@ -25,22 +25,6 @@
       "payDate": "2026-12-15",
       "amount": 5847,
       "market": "KOSPI"
-    },
-    {
-      "name": "농심홀딩스",
-      "code": "072710",
-      "exDate": "2026-12-23",
-      "payDate": "2026-12-23",
-      "amount": 20000,
-      "market": "KOSPI"
-    },
-    {
-      "name": "DH오토리드",
-      "code": "290120",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-08",
-      "amount": 100,
-      "market": "KOSDAQ"
     },
     {
       "name": "모두투어",
@@ -67,11 +51,27 @@
       "market": "KOSDAQ"
     },
     {
-      "name": "에스에이티",
-      "code": "060540",
+      "name": "비트컴퓨터",
+      "code": "032850",
       "exDate": "2026-12-31",
-      "payDate": "2026-12-07",
-      "amount": 50,
+      "payDate": "2026-12-14",
+      "amount": 73,
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "빛샘전자",
+      "code": "072950",
+      "exDate": "2026-12-31",
+      "payDate": "2027-04-15",
+      "amount": 100,
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "앱코",
+      "code": "129890",
+      "exDate": "2026-12-31",
+      "payDate": "2026-12-14",
+      "amount": 71,
       "market": "KOSDAQ"
     },
     {
@@ -97,6 +97,14 @@
       "payDate": "2026-12-09",
       "amount": 140,
       "market": "KOSPI"
+    },
+    {
+      "name": "링네트",
+      "code": "042500",
+      "exDate": "2027-04-30",
+      "payDate": "2027-04-30",
+      "amount": 450,
+      "market": "KOSDAQ"
     }
   ]
 }
