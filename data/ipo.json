@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:49:55+09:00",
+  "updated": "2026-12-16T18:32:36+09:00",
   "source": "KRX KIND / DART",
   "items": [
     {
@@ -1371,7 +1371,7 @@
       "listDate": "2026-12-22",
       "priceBandLow": null,
       "priceBandHigh": null,
-      "finalPrice": null,
+      "finalPrice": 6000,
       "underwriters": [
         "한국투자증권(주)"
       ],
@@ -1385,7 +1385,7 @@
       "listDate": "2026-12-23",
       "priceBandLow": null,
       "priceBandHigh": null,
-      "finalPrice": null,
+      "finalPrice": 11500,
       "underwriters": [
         "미래에셋증권 주식회사"
       ],
