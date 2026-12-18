@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-17T10:51:31+09:00",
+  "updated": "2026-12-18T09:51:35+09:00",
   "source": "DART",
   "items": [
+    {
+      "name": "JB금융지주",
+      "code": "175330",
+      "exDate": "2026-12-16",
+      "payDate": "2026-12-16",
+      "amount": 1299,
+      "market": "KOSPI"
+    },
     {
       "name": "JB금융지주",
       "code": "175330",
@@ -11,19 +19,11 @@
       "market": "KOSPI"
     },
     {
-      "name": "KG모빌리티플랫폼",
-      "code": "381970",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 70,
-      "market": "KOSPI"
-    },
-    {
-      "name": "KG스틸",
-      "code": "016380",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 200,
+      "name": "BNK금융지주",
+      "code": "138930",
+      "exDate": "2026-12-17",
+      "payDate": "2026-12-18",
+      "amount": 1677,
       "market": "KOSPI"
     },
     {
@@ -32,14 +32,6 @@
       "exDate": "2026-12-31",
       "payDate": "2026-12-15",
       "amount": 200,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "KG에코솔루션",
-      "code": "151860",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 150,
       "market": "KOSDAQ"
     },
     {
@@ -51,19 +43,11 @@
       "market": "KOSDAQ"
     },
     {
-      "name": "KG케미칼",
-      "code": "001390",
+      "name": "누보",
+      "code": "332290",
       "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 200,
-      "market": "KOSPI"
-    },
-    {
-      "name": "성우테크론",
-      "code": "045300",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 50,
+      "payDate": "2027-05-31",
+      "amount": 75,
       "market": "KOSDAQ"
     },
     {
@@ -75,27 +59,11 @@
       "market": "KOSDAQ"
     },
     {
-      "name": "엘컴텍",
-      "code": "037950",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 170,
-      "market": "KOSDAQ"
-    },
-    {
       "name": "오상자이엘",
       "code": "053980",
       "exDate": "2026-12-31",
       "payDate": "2026-12-15",
       "amount": 100,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "오성첨단소재",
-      "code": "052420",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 340,
       "market": "KOSDAQ"
     },
     {
@@ -107,12 +75,12 @@
       "market": "KOSDAQ"
     },
     {
-      "name": "파트론",
-      "code": "091700",
+      "name": "키움증권",
+      "code": "039490",
       "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 310,
-      "market": "KOSDAQ"
+      "payDate": "2026-12-17",
+      "amount": 18000,
+      "market": "KOSPI"
     },
     {
       "name": "피앤씨테크",

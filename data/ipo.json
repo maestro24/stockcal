@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:32:36+09:00",
+  "updated": "2026-12-18T09:50:50+09:00",
   "source": "KRX KIND / DART",
   "items": [
     {
@@ -67,20 +67,6 @@
       "priceBandLow": null,
       "priceBandHigh": null,
       "finalPrice": 2000,
-      "underwriters": [
-        "삼성증권(주)"
-      ],
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "테라뷰",
-      "code": null,
-      "subStart": "2025-11-21",
-      "subEnd": "2025-11-24",
-      "listDate": "2025-12-09",
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "finalPrice": 8000,
       "underwriters": [
         "삼성증권(주)"
       ],
@@ -1388,6 +1374,20 @@
       "finalPrice": 11500,
       "underwriters": [
         "미래에셋증권 주식회사"
+      ],
+      "market": "KOSDAQ"
+    },
+    {
+      "name": "제논",
+      "code": null,
+      "subStart": "2026-12-14",
+      "subEnd": "2026-12-15",
+      "listDate": "2026-12-24",
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "finalPrice": 8000,
+      "underwriters": [
+        "삼성증권(주)"
       ],
       "market": "KOSDAQ"
     },
