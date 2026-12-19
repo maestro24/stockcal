@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:51:35+09:00",
+  "updated": "2026-12-19T09:46:01+09:00",
   "source": "DART",
   "items": [
     {
@@ -27,22 +27,6 @@
       "market": "KOSPI"
     },
     {
-      "name": "KG에코솔루션",
-      "code": "151860",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 200,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "KG이니시스",
-      "code": "035600",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 770,
-      "market": "KOSDAQ"
-    },
-    {
       "name": "누보",
       "code": "332290",
       "exDate": "2026-12-31",
@@ -56,14 +40,6 @@
       "exDate": "2026-12-31",
       "payDate": "2026-12-16",
       "amount": 50,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "오상자이엘",
-      "code": "053980",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-15",
-      "amount": 100,
       "market": "KOSDAQ"
     },
     {
