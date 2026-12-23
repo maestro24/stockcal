@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:47:04+09:00",
+  "updated": "2026-12-23T10:31:49+09:00",
   "source": "DART",
   "items": [
     {
@@ -32,14 +32,6 @@
       "exDate": "2026-12-31",
       "payDate": "2027-05-31",
       "amount": 75,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "셀로맥스사이언스",
-      "code": "471820",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-16",
-      "amount": 50,
       "market": "KOSDAQ"
     },
     {
@@ -81,14 +73,6 @@
       "payDate": "2026-12-17",
       "amount": 18000,
       "market": "KOSPI"
-    },
-    {
-      "name": "피앤씨테크",
-      "code": "237750",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-16",
-      "amount": 100,
-      "market": "KOSDAQ"
     },
     {
       "name": "에이치피오",
