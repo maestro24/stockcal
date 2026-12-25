@@ -1,31 +1,7 @@
 {
-  "updated": "2026-12-24T10:37:55+09:00",
+  "updated": "2026-12-25T10:30:02+09:00",
   "source": "DART",
   "items": [
-    {
-      "name": "JB금융지주",
-      "code": "175330",
-      "exDate": "2026-12-16",
-      "payDate": "2026-12-16",
-      "amount": 1299,
-      "market": "KOSPI"
-    },
-    {
-      "name": "BNK금융지주",
-      "code": "138930",
-      "exDate": "2026-12-17",
-      "payDate": "2026-12-18",
-      "amount": 1677,
-      "market": "KOSPI"
-    },
-    {
-      "name": "누보",
-      "code": "332290",
-      "exDate": "2026-12-31",
-      "payDate": "2027-05-31",
-      "amount": 75,
-      "market": "KOSDAQ"
-    },
     {
       "name": "셀트리온제약",
       "code": "068760",
@@ -81,14 +57,6 @@
       "payDate": "2026-12-21",
       "amount": 150,
       "market": "KOSDAQ"
-    },
-    {
-      "name": "키움증권",
-      "code": "039490",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-17",
-      "amount": 18000,
-      "market": "KOSPI"
     },
     {
       "name": "태광",
