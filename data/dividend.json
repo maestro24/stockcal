@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:00:25+09:00",
+  "updated": "2026-12-31T10:48:19+09:00",
   "source": "DART",
   "items": [
     {
@@ -11,59 +11,27 @@
       "market": "KOSPI"
     },
     {
-      "name": "에이치엔에스하이텍",
-      "code": "044990",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-23",
-      "amount": 250,
-      "market": "KOSDAQ"
+      "name": "JB금융지주",
+      "code": "175330",
+      "exDate": "2026-12-30",
+      "payDate": "2026-12-30",
+      "amount": 3313,
+      "market": "KOSPI"
     },
     {
-      "name": "유니테스트",
-      "code": "086390",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-23",
-      "amount": 200,
-      "market": "KOSDAQ"
+      "name": "한국금융지주",
+      "code": "071050",
+      "exDate": "2026-12-30",
+      "payDate": "2026-12-31",
+      "amount": 28374,
+      "market": "KOSPI"
     },
     {
-      "name": "인터로조",
-      "code": "119610",
+      "name": "셀트리온제약",
+      "code": "068760",
       "exDate": "2026-12-31",
-      "payDate": "2026-12-23",
-      "amount": 700,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "케이옥션",
-      "code": "102370",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-23",
-      "amount": 50,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "태광",
-      "code": "023160",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-23",
-      "amount": 250,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "티앤엘",
-      "code": "340570",
-      "exDate": "2026-12-31",
-      "payDate": "2027-04-15",
-      "amount": 950,
-      "market": "KOSDAQ"
-    },
-    {
-      "name": "프럼파스트",
-      "code": "035200",
-      "exDate": "2026-12-31",
-      "payDate": "2026-12-23",
-      "amount": 100,
+      "payDate": "2026-12-21",
+      "amount": 300,
       "market": "KOSDAQ"
     }
   ]
